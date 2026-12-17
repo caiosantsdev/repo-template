@@ -25,7 +25,7 @@ jobs:
         run: npx tsc --noEmit
 
       - name: Lint
-        run: npx eslint src/
+        run: npx eslint .
 
       - name: Format check
-        run: npx prettier --check src/
+        run: npx prettier --check .
